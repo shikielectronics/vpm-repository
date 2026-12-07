@@ -2,7 +2,7 @@
 <html lang="ja" data-theme="dark">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#212121"><meta name="description" content="SHIKI™ Avatar Tools の VCC パッケージリポジトリ。">
+  <meta name="theme-color" content="#212121"><meta name="description" content="SHIKI™ Avatar Tools の VPM パッケージリポジトリ（VCC / ALCOM 対応）。">
   <title>VCC インストール — SHIKI™</title><link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,26 +34,36 @@
   <main class="main" id="main">
     <div class="page-head">
       <div class="eyebrow">SHIKI™ <span class="divider"></span> Unity / Avatar Tools</div>
-      <h1 data-i18n="nav_install">VCC インストール</h1>
-      <p data-i18n="vpm_intro">Unity 向けアバター制作ツールを VCC から導入できます。</p>
+      <h1 data-i18n="page_install_any">VCC / ALCOM で導入</h1>
+      <p data-i18n="vpm_intro_any">Unity 向けアバター制作ツールを VCC または ALCOM から導入できます。</p>
     </div>
 
     <div class="grid">
       <section class="card" aria-labelledby="install-title">
         <div class="card-head">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
-          <h2 id="install-title" data-i18n="install_one">SHIKI のリポジトリを VCC に追加</h2>
+          <h2 id="install-title" data-i18n="install_any">SHIKI のリポジトリを VCC / ALCOM に追加</h2>
         </div>
         <div class="card-body">
-          <p data-i18n="install_one_body">VCC がインストールされた PC で以下のボタンを押してください。ブラウザと VCC の確認画面で追加を許可します。</p>
-          <a class="btn primary lg" href="vcc://vpm/addRepo?url=https%3A%2F%2Fshikielectronics.github.io%2Fvpm-repository%2Fvpm.json"><span data-i18n="install_button">VCC にリポジトリを追加</span><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-          <ol class="steps"><li data-i18n="vpm_step1">ブラウザで VCC を開くことを許可します。</li><li data-i18n="vpm_step2">VCC でリポジトリの追加を確認します。</li><li data-i18n="vpm_step3">対象プロジェクトの Manage Project からツールを追加します。</li></ol>
-          <div class="alert warning"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></svg><p data-i18n="install_beta">β版が見えない場合は Settings → Packages → Show Pre-Release Packages を有効にしてください。</p></div>
-          <details class="manual">
-            <summary><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span data-i18n="install_manual">ボタンで開けない場合</span></summary>
-            <p data-i18n="install_manual_body">VCC の Settings → Packages → Add Repository に次の URL を入力してください。</p>
+          <p data-i18n="install_any_body">VCC または ALCOM がインストールされた PC で、使っているアプリのボタンを押してください。ブラウザとアプリの確認画面で追加を許可します。</p>
+          <div class="install-actions">
+            <a class="btn primary lg" href="vcc://vpm/addRepo?url=https%3A%2F%2Fshikielectronics.github.io%2Fvpm-repository%2Fvpm.json"><span data-i18n="install_button">VCC にリポジトリを追加</span><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+            <a class="btn lg" href="alcom://vpm/addRepo?url=https%3A%2F%2Fshikielectronics.github.io%2Fvpm-repository%2Fvpm.json"><span data-i18n="alcom_button">ALCOM にリポジトリを追加</span><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+          </div>
+          <p class="hint" data-i18n="alcom_note">ALCOM のボタンは ALCOM 1.2.0 以降（現在はベータ版）で使えます。1.1 系では、ALCOM の設定で「ALCOM と vcc: URL を紐付ける」を有効にすると、VCC のボタンで ALCOM が開きます。どちらも開かない場合は、下の手順で追加してください。</p>
+          <ol class="steps"><li data-i18n="any_step1">ブラウザでアプリを開くことを許可します。</li><li data-i18n="any_step2">VCC または ALCOM でリポジトリの追加を確認します。</li><li data-i18n="any_step3">対象プロジェクトの管理画面からツールを追加します。</li></ol>
+          <div class="alert warning"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></svg><p data-i18n="install_beta_any">公開中のパッケージはすべてプレリリース版です。表示されない場合は、VCC では Settings → Packages → Show Pre-Release Packages を、ALCOM では設定の「プレリリース版のパッケージを表示する」を有効にしてください。</p></div>
+          <details class="manual" id="manual">
+            <summary><svg class="icon sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span data-i18n="install_manual_any">手動で追加する</span></summary>
+            <p data-i18n="manual_url">次の URL をコピーします。</p>
             <div class="copy-row"><code id="repo-url">https://shikielectronics.github.io/vpm-repository/vpm.json</code><button class="btn" id="copy-url" type="button" data-i18n="copy">コピー</button></div>
             <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+            <dl class="manual-paths">
+              <dt>VCC</dt>
+              <dd><span data-i18n="manual_vcc">Settings → Packages → Add Repository に URL を貼り付けて、Add を押します。</span></dd>
+              <dt>ALCOM</dt>
+              <dd><span data-i18n="manual_alcom">サイドバーの「パッケージ&amp;テンプレート」→「VPMリポジトリ」タブ →「VPMリポジトリを追加」で URL を貼り付けて、「追加」を押します。</span></dd>
+            </dl>
           </details>
         </div>
       </section>

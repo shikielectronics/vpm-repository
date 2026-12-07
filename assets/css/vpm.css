@@ -136,6 +136,13 @@ a { color: inherit; }
 .copy-row { display: flex; gap: var(--space-2); align-items: center; }
 .copy-row code { flex: 1; min-width: 0; height: 30px; display: flex; align-items: center; padding: 0 10px; border-radius: var(--radius-field); border: 1px solid var(--input-border); background: var(--surface-2); font: var(--fs-2) var(--mono); white-space: nowrap; overflow-x: auto; user-select: all; }
 .copy-feedback { min-height: 18px; margin: 6px 0 0; color: var(--success); font-size: var(--fs-2); }
+.manual-paths { display: grid; grid-template-columns: max-content 1fr; gap: var(--space-2) var(--space-3); margin: var(--space-1) 0 var(--space-2); }
+.manual-paths dt { height: 20px; padding: 0 var(--space-2); border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-2); color: var(--fg-muted); font: 600 var(--fs-1)/18px var(--mono); letter-spacing: .04em; text-align: center; }
+.manual-paths dd { margin: 0; color: var(--fg-muted); }
+
+/* Install buttons (VCC / ALCOM) */
+.install-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.card-body > .hint { margin: var(--space-2) 0 0; color: var(--fg-subtle); font-size: var(--fs-2); }
 
 /* Product */
 .mark { height: 22px; padding: 0 6px; border-radius: 4px; background: var(--fg); color: var(--bg); display: grid; place-items: center; font: 800 var(--fs-1)/1 var(--mono); letter-spacing: .08em; flex: none; }
