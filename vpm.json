@@ -83,6 +83,29 @@
           "license": "MIT",
           "url": "https://github.com/shikielectronics/AvatarTransmute/releases/download/v2.0.0-beta.1/AvatarTransmute-2.0.0-beta.1.zip",
           "zipSHA256": "3e1100557ec15eb6a65875a6f7a99ab0b3f314ab706a11dae8e17e12220ebed1"
+        },
+        "2.0.0-beta.2": {
+          "name": "com.zukki.avatartransmute",
+          "version": "2.0.0-beta.2",
+          "displayName": "Avatar Transmute",
+          "description": "Avatar analysis, copy-based optimization, VRM 1.0 / VRM 0.x export, and cluster-aware Avatar Transmute Editor APIs.",
+          "unity": "2022.3",
+          "author": {
+            "name": "zukki",
+            "email": "shiki.electronics.zukki@gmail.com"
+          },
+          "dependencies": {
+            "com.unity.burst": "1.8.21",
+            "com.unity.collections": "2.5.7",
+            "com.unity.mathematics": "1.3.2"
+          },
+          "vpmDependencies": {
+            "com.shiki.avatar-tools-framework": "^1.0.0-beta.1",
+            "com.shiki.avatar-dynamics-optimizer": "^1.0.0-beta.3"
+          },
+          "license": "MIT",
+          "url": "https://github.com/shikielectronics/AvatarTransmute/releases/download/v2.0.0-beta.2/AvatarTransmute-2.0.0-beta.2.zip",
+          "zipSHA256": "7606f0f1d4fd28faa35024a9b932443091c3426ba3a05fa240e13dc70a5b5a44"
         }
       }
     },
@@ -165,6 +188,28 @@
           "license": "MIT",
           "url": "https://github.com/shikielectronics/AvatarDynamicsOptimizer/releases/download/v1.0.0-beta.2/com.shiki.avatar-dynamics-optimizer-1.0.0-beta.2.zip",
           "zipSHA256": "27cbf01b8caa7c667d939ec771f5f35f2014a940c6d2a9ba1cda2ad73f649a95"
+        },
+        "1.0.0-beta.3": {
+          "name": "com.shiki.avatar-dynamics-optimizer",
+          "version": "1.0.0-beta.3",
+          "displayName": "Avatar Dynamics Optimizer",
+          "description": "Standalone-first avatar optimizer for Unity and VRChat with optional VRCSDK and NDMF bridges.",
+          "unity": "2022.3",
+          "author": {
+            "name": "zukki",
+            "email": "shiki.electronics.zukki@gmail.com"
+          },
+          "dependencies": {
+            "com.unity.burst": "1.8.21",
+            "com.unity.collections": "2.5.7",
+            "com.unity.mathematics": "1.3.2"
+          },
+          "vpmDependencies": {
+            "com.shiki.avatar-tools-framework": "^1.0.0-alpha.1"
+          },
+          "license": "MIT",
+          "url": "https://github.com/shikielectronics/AvatarDynamicsOptimizer/releases/download/v1.0.0-beta.3/com.shiki.avatar-dynamics-optimizer-1.0.0-beta.3.zip",
+          "zipSHA256": "5b31084451336480110f16a87d2c76bfb605e3674b5deaa1744b9c854d1bfbe1"
         }
       }
     }
